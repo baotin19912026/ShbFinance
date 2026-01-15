@@ -1,0 +1,258 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Cảm ơn quý khách</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+
+  <!-- GA EVENT (SAFE) -->
+  <script>
+    if (typeof gtag === "function") {
+      gtag('event', 'lead_submit', {
+        'event_category': 'Lead',
+        'event_label': 'Form Dang Ky'
+      });
+    }
+  </script>
+  <!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('D5BVP9JC77U9GK0PMA30');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1969974450230357');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1969974450230357&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+  <style>
+    body {
+      background: #f5f7fb;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      background: #fff;
+      padding: 14px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header img {
+      height: 42px;
+    }
+
+    .btn-register {
+      background: #ff7a00;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* ===== MAIN ===== */
+    .thank-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 12px 0;
+    }
+
+    .thank-box {
+      background: #ffffff;
+      padding: 36px 24px 28px;
+      border-radius: 18px;
+      max-width: 460px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.1);
+      margin-bottom: 28px;
+    }
+
+    /* 🔥 TIÊU ĐỀ MÀU CAM */
+    .thank-box h1 {
+      color: #ff7a00;
+      font-size: 22px;
+      margin-bottom: 14px;
+    }
+
+    .thank-box p {
+      font-size: 15px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* 🔥 KHUNG GIỜ – TO HƠN + MÀU CAM */
+    .thank-note {
+      margin-top: 14px;
+      font-size: 16px;
+      color: #ff7a00;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    .thank-actions {
+      margin-top: 26px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-home {
+      background: #eee;
+      color: #333;
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .btn-zalo {
+      background: #0068ff;
+      color: #fff;
+      padding: 14px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    /* ===== KHỐI ẢNH DƯỚI ===== */
+    .thank-image-wrap {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .thank-image-wrap img {
+      width: 100%;
+      max-width: 1100px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .thank-footer {
+      margin: 26px 0 80px;
+      font-size: 12px;
+      color: #777;
+      text-align: center;
+    }
+
+    /* ===== ZALO FLOAT ===== */
+    .zalo-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+    }
+
+    .zalo-float img {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.35);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <a href="/">
+      <img src="{% static 'img/logo.png' %}" alt="SHBFinance">
+    </a>
+    <a href="/" class="btn-register">Đăng ký ngay</a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<div class="thank-wrapper">
+
+  <div class="thank-box">
+
+    <h1>Gửi thông tin thành công</h1>
+
+    <p>
+      Cảm ơn anh/chị đã để lại thông tin.<br>
+      Chuyên viên tài chính sẽ liên hệ tư vấn trong thời gian sớm nhất.
+    </p>
+
+    <p class="thank-note">
+      Anh/chị vui lòng để ý điện thoại<br>
+      trong khung giờ <b>08h – 20h</b>
+    </p>
+
+    <div class="thank-actions">
+      <a href="/" class="btn-home">← Quay lại trang chủ</a>
+      <a href="https://zalo.me/0829133391" class="btn-zalo" target="_blank">
+        Chat Zalo tư vấn ngay
+      </a>
+    </div>
+
+  </div>
+
+  <!-- ẢNH FOOTER -->
+  <div class="thank-image-wrap">
+    <img src="{% static 'img/thanks_you.png' %}" alt="">
+  </div>
+
+  <div class="thank-footer">
+    © 2026 – Tư vấn vay tín chấp | SHBFinance
+  </div>
+
+</div>
+
+<!-- ZALO FLOAT -->
+<a href="https://zalo.me/0829133391" class="zalo-float" target="_blank">
+  <img src="{% static 'img/zalo.png' %}" alt="Chat Zalo">
+</a>
+<script>
+  if (typeof fbq === "function") {
+    fbq('track', 'Lead');
+  }
+</script>
+<script>
+  ttq.track('SubmitForm');
+</script>
+
+</body>
+</html>
